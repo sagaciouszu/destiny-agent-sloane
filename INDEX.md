@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/sloane-voice-core.md` | core voice DNA |
+| `voice/sloane-voice-quotes.md` | verified voice quotes |
 
 ## World
 
